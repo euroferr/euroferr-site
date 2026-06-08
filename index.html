@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>EUROFERR</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #eef2f6;
+    }
+
+    /* HEADER */
+    header {
+      background: #0a2a66;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #0a2a66, #1e4fa8);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: #ff7a00;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* SEZIONE */
+    .container {
+      padding: 30px;
+    }
+
+    h3 {
+      margin-bottom: 15px;
+    }
+
+    /* PRODOTTI */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .price {
+      color: #0a2a66;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    /* BOTTONI */
+    button {
+      background: #ff7a00;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      margin-top: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #e86c00;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0a2a66;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>EUROFERR</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Ferramenta e Bricolage a Monopoli</h2>
+  <p>Tutto quello che ti serve per casa, lavoro e professionisti</p>
+  <a class="btn" href="shop.html">Vai allo Shop</a>
+</div>
+
+<div class="container">
+
+  <h3>🔥 Prodotti in evidenza</h3>
+
+  <div class="grid">
+
+    <div class="card">
+      <h4>Trapano Bosch</h4>
+      <div class="price">89 €</div>
+      <button>Aggiungi al carrello</button>
+    </div>
+
+    <div class="card">
+      <h4>Scarpe antinfortunistiche</h4>
+      <div class="price">59 €</div>
+      <button>Aggiungi al carrello</button>
+    </div>
+
+    <div class="card">
+      <h4>Vernice bianca 5L</h4>
+      <div class="price">25 €</div>
+      <button>Aggiungi al carrello</button>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2026 EUROFERR - Monopoli | Tutti i diritti riservati
+</footer>
+
+</body>
+</html>

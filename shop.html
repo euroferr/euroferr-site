@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>EUROFERR - Shop</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #f4f6f9;
+    }
+
+    header {
+      background: #0a2a66;
+      color: white;
+      padding: 20px;
+    }
+
+    a {
+      color: white;
+      text-decoration: none;
+      margin-right: 15px;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    button {
+      background: #ff7a00;
+      color: white;
+      border: none;
+      padding: 8px;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .cart-box {
+      background: white;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>EUROFERR SHOP</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <h2>Prodotti</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h4>Trapano Bosch</h4>
+      <p>89 €</p>
+      <button onclick="add('Trapano Bosch', 89)">Aggiungi</button>
+    </div>
+
+    <div class="card">
+      <h4>Scarpe antinfortunistiche</h4>
+      <p>59 €</p>
+      <button onclick="add('Scarpe antinfortunistiche', 59)">Aggiungi</button>
+    </div>
+
+    <div class="card">
+      <h4>Vernice bianca 5L</h4>
+      <p>25 €</p>
+      <button onclick="add('Vernice bianca', 25)">Aggiungi</button>
+    </div>
+
+  </div>
+
+  <div class="cart-box">
+    <h3>🛒 Carrello</h3>
+    <div id="cart"></div>
+    <h3 id="total">Totale: 0 €</h3>
+  </div>
+
+</div>
+
+<script>
+let cart = [];
+
+function add(name, price) {
+  cart.push({ name, price });
+  render();
+}
+
+function render() {
+  let cartDiv = document.getElementById("cart");
+  let totalDiv = document.getElementById("total");
+
+  cartDiv.innerHTML = "";
+
+  let total = 0;
+
+  cart.forEach(p => {
+    total += p.price;
+    cartDiv.innerHTML += `<p>${p.name} - ${p.price} €</p>`;
+  });
+
+  totalDiv.innerText = "Totale: " + total + " €";
+}
+</script>
+
+</body>
+</html>
